@@ -1,0 +1,8 @@
+*.java text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+*.pdf binary
+*.pptx binary
+*.docx binary
+*.asta binary
